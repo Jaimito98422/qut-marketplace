@@ -2,7 +2,7 @@
         <a class="navbar-brand navbarAlign" href="index.php">
           <img src="../images/QUT-logo-768x374.png" width="30%" height="30%" alt="">
         </a>
-        <a id="loginHide" class="navbar-brand loginText" href="login.php"><img src="../images/loginlock2.PNG" style="padding-right: 0.3vw; padding-bottom: 0.3vw;"/>Login</a>
+        <a id="loginHide" class="navbar-brand loginText" href="login.php"><img src="../images/loginlock2.png" style="padding-right: 0.3vw; padding-bottom: 0.3vw;"/>Login</a>
         <?php 
         //Move this to a new navbar maybe because this is not aligning the nav elements       
         //Hide login button when logged in and change it with username with a drop down on it to logout
