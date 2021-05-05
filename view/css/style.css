@@ -1,0 +1,787 @@
+html {
+    scroll-behavior: smooth;
+  }
+
+body{
+    height: 100%;
+}
+
+.frontTitleMarket{
+    color: #fff !important;
+    font-family: sans-serif;
+    font-size: 3vw;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    font-weight: bold;
+}
+
+.frontTitleDesc{
+    color: #fff !important;
+    font-size: 1.2vw;
+    font-family: sans-serif;
+    padding: 1rem;
+}
+
+.hero-text {
+    text-align: left;
+    position: absolute;
+    top: 120%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    color: white;
+    width: 50vw;
+    height: 50vw;
+    opacity: 0.95;
+}
+
+
+
+.hero-text-top{
+    background-color: #0066b9;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+}
+
+.hero-text-sub {
+    background-color: #0a4a7e;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+ 
+a{
+    font-weight: bold;
+    font-size: 1vw;
+    color: #fff !important;
+}
+
+.navbarItemsAlign{
+    margin-left: 25vw;
+}
+
+.pushDownItems{
+    margin-bottom: 10% !important; 
+    margin-top: 5% !important; 
+    width: 80% !important;
+}
+
+@media (max-width: 1700px) {
+    .navbarItemsAlign{
+        margin-left: 22vw;
+    }
+    }
+
+@media (max-width: 1400px) {
+    .navbarItemsAlign{
+        margin-left: 15vw;
+    }
+    }
+@media (max-width: 1350px) {
+    .navbarItemsAlign{
+        margin-left: 13vw;
+    }
+    }
+
+@media (max-width: 1250px) {
+    .navbarItemsAlign{
+        margin-left: 8vw;
+    }
+    .hero-text{
+        width: 50vw;
+        height: 25vw;
+        top: 70%;
+        left: 40%;
+    }
+    .frontTitleDesc{
+        font-size: 1.5vw;
+    }
+    }
+    
+
+@media (max-width: 990px) {
+    .navbarAlign{
+        margin-left: 0%;
+    }
+    .navbarItemsAlign{
+        margin-left: 0%;
+    }
+    .galleryFrontDesc{
+        font-size: 3rem;
+    }
+    .frontTitleDesc{
+        font-size: 3vw;
+    }
+    .hero-text{
+        width:100%;
+        position: absolute;
+        top: 130%;
+        left: 50%;
+    }
+    .pushDownItems{
+        margin-top: 40% !important;
+    }
+    }
+
+@media (max-width: 600px){
+    .pushDownItems{
+        margin-top: 70% !important;
+    }
+    .frontTitleMarket{
+        font-size: 8vw;
+    }
+    .frontTitleDesc{
+        font-size: 3.5vw;
+    }
+    }
+
+
+.navbar{
+    background: #fff;
+ }
+
+ #navbarOverRide{
+    background: #fff;
+ }
+
+ .itemDescription{
+     margin-top: 5%;
+    font-size: 1rem;
+ }
+
+.itemHeader{
+    font-size: 1.5rem;
+    margin-top: 1%;
+}
+
+   
+.dropdown-toggle::after {
+    transition: transform 0.15s linear; 
+}
+
+.nav-item:hover > #navbarDropdown1{
+    color: #0a4a7e !important;
+}
+
+.dropdown-item{
+    color: #0a4a7e !important;
+}
+
+p {
+    font-size: 5vw;
+    color: black;
+    font-weight: normal;
+}
+
+h3 {
+    font-family: 'Cinzel', serif;
+}
+
+input {
+    font-family: 'Cinzel', serif;
+    font-style: italic;
+}
+
+#responsiveDope{
+    text-align: center;
+}
+
+#section1{
+    height: 3vh;
+}
+
+.ulClass{
+    list-style-type: none;
+    display: table;
+    line-height: 5vw;
+    margin: 0 auto;
+}
+
+.footerOwnClass{
+    display: inline;
+}
+
+#footerOwn{
+    background-color: #00569c;
+}
+
+.galleryFront{
+    margin-bottom: 5vw;
+    margin-left:17%;
+}
+
+#footerText{
+    color: white;
+    font-size: 2vh;
+    text-align: center;
+    padding-top: 1%;
+}
+
+.galleryImage{
+    height: 100%;
+    width: 100%;
+}
+.galleryFrontDesc{
+    font-size: 2.5rem !important;
+}
+
+.loginText{
+    text-decoration: underline;
+}
+
+#section1:hover{
+    transform: scale(1.3, 1.3);
+    transition-duration: 0.3s;
+}
+
+.socialMedia{
+    width: 15%;
+    margin-right: 5%;
+}
+
+@media only screen and (max-width: 1000px){
+    #responsiveDope{
+        text-align: center;
+        font-size: 10vw;
+    }
+    .galleryFrontDesc{
+        font-size: 2.0rem !important;
+    }
+}
+
+@media only screen and (max-width: 600px){
+    #responsiveDope{
+        text-align: center;
+        font-size: 15vw;
+    }
+    #videoFront{
+        height: 85vh !important;
+        width: 85vw !important;
+    }
+}
+
+.container{
+    width: 1800px !important;
+}
+
+.profileImage{
+    width: auto;
+    height: auto;
+    margin-left: 1vw;
+}
+
+/* Contact Us CSS may refer to above CSS as well */
+
+.contactHeaderBox{
+    background-color: #0066b9 ;
+    width: 25%;
+    margin-top: 5%;
+    margin-left: 10%;
+    padding: 0.5%;
+    margin-bottom: 1%;
+}
+
+.referenceLink{
+    color: #0066b9 !important;
+    margin-left: 10%;
+}
+
+.referenceLinkSeperator{
+    margin-left: 1%;
+    color: #0066b9 !important;
+}
+
+.referenceLink2{
+    color: #0066b9 !important;
+    margin-left: 1%;
+}
+
+
+.referenceLinkDiv{
+    margin-bottom: 3%;
+}
+
+.getInTouch{
+    color: #0066b9 !important;
+    margin-left: 10%;
+    font-size: 2vw;
+}
+
+.getInTouchDiv{
+    margin-bottom: 1%;
+}
+
+.contactHeader{
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 4vw;
+}
+
+.contactDetailsTitle{
+    color: black !important;
+    font-size: 1vw;
+    margin-left: 5%;
+    margin-top: 2%;
+}
+
+.contactDetailsDiv{
+    border-style: solid;
+    border-width: thin;
+    border-color: black !important;
+    width: 25%;
+    margin-left: 10%;
+    margin-bottom: 5%;
+}
+
+.contactDetailsContent{
+    color: #0066b9 !important;
+    font-size: 1vw;
+    margin-left: 2%;
+    margin-top: 1%;
+}
+
+.HiQLinkReference{
+    color: #0066b9 !important;
+    font-size: 1vw;
+    margin-left: 2%;
+    margin-top: 1%;
+}
+
+.QUTChatBotReference{
+    color: #0066b9 !important;
+    font-size: 1vw;
+    margin-left: 2%;
+    margin-top: 1%; 
+}
+
+.referenceLinkSeperatorContact{
+    color: #0066b9 !important;
+    font-size: 1vw;
+    margin-left: 2%;
+    margin-top: 1%; 
+}
+
+.map-container-6{
+    overflow:hidden;
+    padding-bottom:56.25%;
+    height:0;
+}
+
+.map-container-6 iframe{
+    left:0;
+    top:0;
+    height:100%;
+    width:100%;
+    margin-left: 10%;
+}
+
+.cardCustom{
+    width: 50%;
+    margin-left: 10%;
+    margin-bottom: 2%;
+}
+
+.mapContainer{
+    margin-left: 10%;
+    width: 100%;
+    height: 600px;
+}
+
+/* Responsiveness for Contact Page */
+@media (max-width: 1350px){
+    .contactHeaderBox{
+        margin-top: 10%;
+        width: 35%;
+    }
+    .contactHeader{
+        font-size: 6vw;
+    }
+    .cardCustom{
+        width: 80%;
+        margin-bottom: 5%;
+    }
+    .card-header{
+        font-size: 2.5vw;
+    }
+    .contactDetailsContent{
+        font-size: 2vw;
+    }
+    .HiQLinkReference{
+        font-size: 2vw;
+    }
+    .referenceLinkSeperatorContact{
+        font-size: 2vw;
+    }
+    .QUTChatBotReference{
+        font-size: 2vw;
+    }
+    .getInTouch{
+        font-size: 4vw;
+    }
+    .referenceLink{
+        font-size: 2vw;
+    }
+    .referenceLink2{
+        font-size: 2vw;
+    }
+    .referenceLinkSeperator{
+        font-size: 2vw;
+    }
+    .referenceLinkDiv{
+        margin-bottom: 10%;
+    }
+}
+
+@media (max-width: 1250px){
+    .contactHeaderBox{
+        margin-top: 10%;
+        width: 80%;
+    }
+    .contactHeader{
+        font-size: 8vw;
+    }
+    .cardCustom{
+        width: 80%;
+    }
+    .card-header{
+        font-size: 3vw;
+    }
+    .contactDetailsContent{
+        font-size: 2vw;
+    }
+    .HiQLinkReference{
+        font-size: 2vw;
+    }
+    .referenceLinkSeperatorContact{
+        font-size: 2vw;
+    }
+    .QUTChatBotReference{
+        font-size: 2vw;
+    }
+    .getInTouch{
+        font-size: 5vw;
+    }
+    .referenceLink{
+        font-size: 2.5vw;
+    }
+    .referenceLink2{
+        font-size: 2.5vw;
+    }
+    .referenceLinkSeperator{
+        font-size: 2.5vw;
+    }
+    .referenceLinkDiv{
+        margin-bottom: 10%;
+    }
+}
+
+@media (max-width: 990px){
+    .contactHeaderBox{
+        margin-top: 45%;
+        width: 80%;
+    }
+    .contactHeader{
+        font-size: 10vw;
+    }
+    .cardCustom{
+        width: 80%;
+        margin-bottom: 10%;
+    }
+    .card-header{
+        font-size: 4.5vw;
+    }
+    .contactDetailsContent{
+        font-size: 3vw;
+    }
+    .HiQLinkReference{
+        font-size: 2.5vw;
+    }
+    .referenceLinkSeperatorContact{
+        font-size: 2.5vw;
+    }
+    .QUTChatBotReference{
+        font-size: 2.5vw;
+    }
+    .getInTouch{
+        font-size: 6vw;
+    }
+    .referenceLink{
+        font-size: 3vw;
+    }
+    .referenceLink2{
+        font-size: 3vw;
+    }
+    .referenceLinkSeperator{
+        font-size: 3vw;
+    }
+    .referenceLinkDiv{
+        margin-bottom: 10%;
+    }
+}
+
+@media (max-width: 600px){
+    .contactHeaderBox{
+        margin-top: 60%;
+        width: 80%;
+    }
+    .contactHeader{
+        font-size: 10vw;
+    }
+    .cardCustom{
+        width: 80%;
+    }
+    .card-header{
+        font-size: 5vw;
+    }
+    .contactDetailsContent{
+        font-size: 4vw;
+    }
+    .HiQLinkReference{
+        font-size: 4vw;
+    }
+    .referenceLinkSeperatorContact{
+        font-size: 4vw;
+    }
+    .QUTChatBotReference{
+        font-size: 4vw;
+    }
+    .getInTouch{
+        font-size: 7vw;
+    }
+    .referenceLink{
+        font-size: 4vw;
+    }
+    .referenceLink2{
+        font-size: 4vw;
+    }
+    .referenceLinkSeperator{
+        font-size: 4vw;
+    }
+    .referenceLinkDiv{
+        margin-bottom: 10%;
+    }
+    }
+
+    /* Login Page */
+    #loginBackground{
+        background: url(../images/qutlogin-bg-min.jpg);
+        background-repeat: no-repeat;
+    }
+
+    .loginForm{
+        width: 25%;
+        margin: auto;
+        margin-top: 10%;
+        margin-bottom: 15%;
+        background-color: #fff;
+    }
+
+    .loginButton{
+        width: 80%;
+        margin-left: 10%;
+        margin-top: 3%;
+        margin-bottom: 3%;
+    }
+
+    .emailLabel{
+        padding-top: 3%;
+    }
+
+    .formLoginSpacing{
+        margin-left: 3%;
+        margin-right: 3%;
+        margin-top: 3%;
+    }
+
+    .loginToQUTServices{
+        background-color: #165e9c;
+    }
+
+    .loginServiceHeader{
+        text-align: center;
+        color: white;
+        padding-top: 2%;
+        padding-bottom: 2%;
+    }
+
+    .forgotPassword{
+        color: #0066b9 !important;
+        font-size: 16px;
+        font-weight: normal;
+        float: right;
+        text-decoration: underline;
+    }
+
+    .registerButton{
+        color: #0066b9 !important;
+        font-size: 16px;
+        font-weight: normal;
+        text-decoration: underline;
+        margin-left: 3%;
+    }
+
+    .orLoginButton{
+        color: #0066b9 !important;
+        font-size: 16px;
+        font-weight: normal;
+        text-decoration: underline;
+        margin-left: 3%;
+    }
+
+    input[type="text"], input[type="password"], input[type="number"]{
+        background-color : #fff8c5; 
+      }
+
+    @media (max-width: 1350px){
+        .loginForm{
+            width: 50%;
+        }
+        #footerOwn{
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    }
+
+    @media (max-width: 1250px){
+        .loginForm{
+            width: 50%;
+        }
+        #footerOwn{
+            position: fixed;
+            width: 100%;
+        }
+    }
+
+    @media (max-width: 990px){
+        .loginForm{
+            width: 60%;
+        }  
+        #footerOwn{
+            position: fixed;
+            width: 100%;
+        }
+    }
+    
+    @media (max-width: 600px){
+        .loginForm{
+            width: 90%;
+            margin-bottom: 10%;
+        }
+        .loginFormDiv{
+            padding-bottom: 150px;
+        }
+        #footerOwn{
+            position: static;
+            width: 100%;
+        }
+    }
+
+    /* Featured Page */
+
+    .productDescShowCase{
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.1em;
+        font-weight: 300;
+        line-height: 1.7em;
+        color: #999;
+    }
+
+    .featuredProductCards{
+        margin-left: 7.5%;
+        margin-bottom: 10%;
+    }
+    
+    .card{
+        display: inline-block !important;
+    }
+
+    .featuredBoxTitle{
+        margin: auto;
+        margin-top: 2%;
+        background-color: #0066b9;
+        width: 25%;
+        padding-bottom: 0.1%;
+        margin-bottom: 7%;
+    }
+    
+    .featuredTitle{
+        color: white;   
+        text-align: center;    
+    }
+
+    .featuredBanner{
+        height: 20%;
+    }
+
+    @media (max-width: 1250px){
+        .featuredTitle{
+            font-size: 5vw;
+        }
+        .featuredBoxTitle{
+            width: 40%;
+            margin: auto;
+            margin-top: 5%;
+            margin-bottom: 10%;
+        }
+    }
+
+    @media (max-width: 990px){
+        .featuredTitle{
+            font-size: 8vw;
+        }
+        .featuredBoxTitle{
+            width: 60%;
+            margin: auto;
+            margin-top: 5%;
+            margin-bottom: 10%;
+        }
+    }
+
+    @media (max-width: 600px){
+        .featuredProductCards{
+            margin-left: 17%;
+        }
+        .featuredBoxTitle{
+            width: 80%;
+            margin-left: 10%;
+        }
+        .featuredTitle{
+            font-size: 10vw;
+        }
+
+    }
+
+    /* About Page */
+
+    #aboutBody{
+        background: url(../images/about-banner.jpg);
+        background-size: 100%, 100%;
+        background-repeat: no-repeat;
+    }
+
+    .aboutBanner{
+        width: 100%;
+    }
+
+    .aboutContent{
+        height: 1000px;
+    }
+
+    .aboutTitleBox{
+        width: 20%;
+        margin-top: 2%;
+        background-color: #0066b9;
+        margin-top: 30%;
+        margin-left: 10%;
+        padding-bottom: 0.1%;
+    }
+    
+    .aboutTitleHeader{
+        color: white;   
+        text-align: center;    
+    }
+
+    /* 990
+    1250
+    1350
+    1400 */
