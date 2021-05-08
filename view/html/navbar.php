@@ -48,6 +48,8 @@
                 <a class="dropdown-item navbar-brand" href="arts.php">Arts</a>
                 <div class="dropdown-divider"></div>
                 <a class="dropdown-item navbar-brand" href="industrial.php">Industrial</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item navbar-brand" href="newProduct.php">Add New Listing</a>
               </div>
               </li>
               <div class="dropdown-divider"></div>

@@ -6,6 +6,12 @@ body{
     height: 100%;
 }
 
+.addItemForm{
+    background-color: #f2f2f2 !important; 
+    border-style:solid !important; 
+    border-width: thin !important;
+}
+
 .frontTitleMarket{
     color: #fff !important;
     font-family: sans-serif;
@@ -559,6 +565,7 @@ input {
     .referenceLinkDiv{
         margin-bottom: 10%;
     }
+
     }
 
     /* Login Page */
@@ -723,6 +730,9 @@ input {
             margin-top: 5%;
             margin-bottom: 10%;
         }
+        #aboutBody{
+            background-image: none;
+        }
     }
 
     @media (max-width: 990px){
@@ -734,6 +744,9 @@ input {
             margin: auto;
             margin-top: 5%;
             margin-bottom: 10%;
+        }
+        #aboutBody{
+            background-image: none;
         }
     }
 
@@ -748,7 +761,9 @@ input {
         .featuredTitle{
             font-size: 10vw;
         }
-
+        #aboutBody{
+            background-image: none;
+        }
     }
 
     /* About Page */

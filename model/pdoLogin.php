@@ -16,7 +16,7 @@
             if($password == $loginResult['password']){
                 $_SESSION["username"] = $username;
                 $_SESSION["login"]    = true;
-                header("Location: ../view/html/index.php");
+                header("Location: pdoSelectID.php");
             } else{
                 header("Location: ../view/html/login.php");
             }

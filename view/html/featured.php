@@ -35,40 +35,7 @@
       <div class="featuredBoxTitle">
           <p class="featuredTitle">Featured</p>
       </div>
-      <div class="featuredProducts">
-        <div class="card featuredProductCards" style="width: 18rem;">
-          <img class="card-img-top" src="../images/poster.jpg" alt="Card image cap">
-          <div class="card-body">
-            <h5 class="card-title">Poster</h5>
-            <p class="card-text productDescShowCase">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-            <a href="#" class="btn btn-primary">Add to cart</a>
-          </div>
-        </div>
-        <div class="card featuredProductCards" style="width: 18rem;">
-          <img class="card-img-top" src="../images/poster.jpg" alt="Card image cap">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text productDescShowCase">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-            <a href="#" class="btn btn-primary">Add to cart</a>
-          </div>
-        </div>
-        <div class="card featuredProductCards" style="width: 18rem;">
-          <img class="card-img-top" src="../images/poster.jpg" alt="Card image cap">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text productDescShowCase">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-            <a href="#" class="btn btn-primary">Add to cart</a>
-          </div>
-        </div>
-        <div class="card featuredProductCards" style="width: 18rem;">
-          <img class="card-img-top" src="../images/poster.jpg" alt="Card image cap">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text productDescShowCase">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-            <a href="#" class="btn btn-primary">Add to cart</a>
-          </div>
-        </div>
-      </div>
+      <?php include '../../model/featuredSelect.php'; ?>
       <?php include 'footer.php'; ?>
       <script>
         $('.carousel').carousel({
