@@ -38,8 +38,7 @@
       </div>
       <div class="featuredProducts">
       <?php include '../../model/electronicsSelect.php' ?>
-        <?php echo "Hey"; ?>
-      </div>
+       </div>
       <?php include 'footer.php'; ?>
       <script>
         $('.carousel').carousel({
