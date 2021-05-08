@@ -36,6 +36,7 @@
           <p class="featuredTitle">Featured</p>
       </div>
       <?php include '../../model/featuredSelect.php'; ?>
+      <?php echo "Hey"; ?>
       <?php include 'footer.php'; ?>
       <script>
         $('.carousel').carousel({
