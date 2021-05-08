@@ -38,6 +38,7 @@
       </div>
       <div class="featuredProducts">
       <?php include '../../model/electronicsSelect.php' ?>
+        <?php echo "Hey"; ?>
       </div>
       <?php include 'footer.php'; ?>
       <script>
