@@ -2,7 +2,6 @@
 
     try {
         $stmt = $conn->prepare("SELECT * FROM storeitems WHERE storeItemsCategoryID=2");
-        $stmt->bindParam(':user', $username);
         $stmt->execute();
         $result = $stmt->fetchAll(PDO::FETCH_ASSOC);
 

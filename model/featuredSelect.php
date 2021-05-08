@@ -2,7 +2,6 @@
 
     try {
         $stmt = $conn->prepare("SELECT * FROM storeitems ORDER BY storeItemID DESC LIMIT 4");
-        $stmt->bindParam(':user', $username);
         $stmt->execute();
         $result = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
