@@ -730,9 +730,6 @@ input {
             margin-top: 5%;
             margin-bottom: 10%;
         }
-        #aboutBody{
-            background-image: none;
-        }
     }
 
     @media (max-width: 990px){
@@ -744,9 +741,6 @@ input {
             margin: auto;
             margin-top: 5%;
             margin-bottom: 10%;
-        }
-        #aboutBody{
-            background-image: none;
         }
     }
 
@@ -761,14 +755,11 @@ input {
         .featuredTitle{
             font-size: 10vw;
         }
-        #aboutBody{
-            background-image: none;
-        }
     }
 
     /* About Page */
 
-    #aboutBody{
+    .aboutBody{
         background: url(../images/about-banner.jpg);
         background-size: 100%, 100%;
         background-repeat: no-repeat;
@@ -784,9 +775,8 @@ input {
 
     .aboutTitleBox{
         width: 20%;
-        margin-top: 2%;
         background-color: #0066b9;
-        margin-top: 30%;
+        margin-top: 25%;
         margin-left: 10%;
         padding-bottom: 0.1%;
     }
@@ -796,6 +786,280 @@ input {
         text-align: center;    
     }
 
+    .referenceLinkAbout{
+        color: #0066b9 !important;
+        margin-left: 10%;
+    }
+    
+    .referenceLinkSeperatorAbout{
+        margin-left: 1%;
+        color: #0066b9 !important;
+    }
+    
+    .referenceLink2About{
+        color: #0066b9 !important;
+        margin-left: 1%;
+    }
+    
+    
+    .referenceLinkDivAbout{
+        margin-top: 3%;
+    }
+
+    .qutEntrepreneurshipBigHeader{
+        color: #0066b9;   
+        margin-left: 10%;
+        text-decoration: underline;
+    }
+
+    .qutEntrepreneurshipContent{
+        display:inline-block;
+    }
+
+    .smallHeaderAboutTop{
+        font-size: 1vw;
+        margin-top: 3%;
+        margin-left: 10%;
+    }
+
+    .smallHeaderAbout{
+        font-size: 0.9vw;
+        margin-top: 3%;
+    }
+
+    .textQutEntrepreneurshipContent{
+        width: 70%;
+        margin-left: 10%;
+    }
+
+    .qutEntrepreneurshipImage{
+        margin-left: 10%;
+        float: right;
+    }
+    
+    .yearInReviewDiv{
+        background-color: #e8eef3;
+        padding-bottom: 1%;
+    }
+
+    .yearInReviewTitle{
+        font-size: 2vw;
+        color: #0066b9 !important;
+        margin-top: 5%;
+        font-weight: bold;
+        margin-left: 10%;
+    }
+
+    .yearInReviewText{
+        font-size: 0.9vw;
+        margin-left: 10%;
+        padding-right: 40%;
+    }
+
+    .yearInReviewDownloadPDF{
+        font-size: 0.9vw;
+        color: black !important;
+        margin-left: 10%;
+    }
+
+    .findUsAtTitle{
+        font-size: 3vw;
+        color: #0066b9 !important;
+        margin-top: 5%;
+        font-weight: bold;
+        margin-left: 10%;
+    }
+
+    .qutEntrepreneurshipLink{
+        font-size: 2vw;
+        color: #0066b9 !important;
+        margin-top: 5%;
+        font-weight: bold;
+        margin-left: 10%;
+        text-decoration: underline;
+    }
+
+    .aboutFooter{
+        margin-top: 20%;
+    }
+    
+    @media (max-width: 1250px){
+        .aboutBody{
+            background: none;
+        }
+        .aboutTitleBox{
+            margin-top:10%;
+            width: 80%;
+        }
+        .aboutTitleHeader{
+            font-size: 10vw;
+        }
+        .referenceLinkAbout{
+            font-size: 2vw;
+        }
+        .referenceLinkSeperatorAbout{
+            font-size: 2vw;
+        }
+        .referenceLink2About{
+            font-size: 2vw; 
+        }
+        .qutEntrepreneurshipContent{
+            width:80%;
+        }
+        .smallHeaderAboutTop{
+            font-size: 2vw; 
+        }
+        .qutEntrepreneurshipBigHeader{
+            font-size: 5.5vw; 
+        }
+        .smallHeaderAbout{
+            font-size: 2vw; 
+        }
+        .qutEntrepreneurshipImage{
+            display: none;
+        }
+        .textQutEntrepreneurshipContent{
+            width: 100%;
+        }
+        .yearInReviewTitle{
+            font-size: 5vw;
+        }
+        .yearInReviewText{
+            font-size: 2vw;
+            padding-right: 10%;
+        }
+        .yearInReviewDownloadPDF{
+            font-size: 2vw;
+        }
+        .qutEntrepreneurshipLink{
+            font-size: 5vw;
+        }
+        .findUsAtTitle{
+            font-size: 4.5vw;
+        }
+        .aboutFooter{
+            margin-top: 60%;
+            position: static !important;
+        }
+    }
+    @media (max-width: 990px){
+        .aboutBody{
+            background: none;
+        }
+        .aboutTitleBox{
+            margin-top:10%;
+            width: 80%;
+        }
+        .aboutTitleHeader{
+            font-size: 10vw;
+        }
+        .referenceLinkAbout{
+            font-size: 2vw;
+        }
+        .referenceLinkSeperatorAbout{
+            font-size: 2vw;
+        }
+        .referenceLink2About{
+            font-size: 2vw; 
+        }
+        .qutEntrepreneurshipContent{
+            width:80%;
+        }
+        .smallHeaderAboutTop{
+            font-size: 2vw; 
+        }
+        .qutEntrepreneurshipBigHeader{
+            font-size: 5.5vw; 
+        }
+        .smallHeaderAbout{
+            font-size: 2vw; 
+        }
+        .qutEntrepreneurshipImage{
+            display: none;
+        }
+        .textQutEntrepreneurshipContent{
+            width: 100%;
+        }
+        .yearInReviewTitle{
+            font-size: 5vw;
+        }
+        .yearInReviewText{
+            font-size: 2vw;
+            padding-right: 10%;
+        }
+        .yearInReviewDownloadPDF{
+            font-size: 2vw;
+        }
+        .qutEntrepreneurshipLink{
+            font-size: 5vw;
+        }
+        .findUsAtTitle{
+            font-size: 4.5vw;
+        }
+        .aboutFooter{
+            margin-top: 40%;
+            position: static !important;
+        }
+    }
+
+    @media (max-width: 600px){
+        .aboutBody{
+            background: none;
+        }
+        .aboutTitleBox{
+            margin-top:10%;
+            width: 80%;
+        }
+        .aboutTitleHeader{
+            font-size: 10vw;
+        }
+        .referenceLinkAbout{
+            font-size: 4vw;
+        }
+        .referenceLinkSeperatorAbout{
+            font-size: 4vw;
+        }
+        .referenceLink2About{
+            font-size: 4vw; 
+        }
+        .qutEntrepreneurshipContent{
+            width:80%;
+        }
+        .smallHeaderAboutTop{
+            font-size: 3.5vw; 
+        }
+        .qutEntrepreneurshipBigHeader{
+            font-size: 5.5vw; 
+        }
+        .smallHeaderAbout{
+            font-size: 3.5vw; 
+        }
+        .qutEntrepreneurshipImage{
+            display: none;
+        }
+        .textQutEntrepreneurshipContent{
+            width: 100%;
+        }
+        .yearInReviewTitle{
+            font-size: 5vw;
+        }
+        .yearInReviewText{
+            font-size: 3.5vw;
+            padding-right: 10%;
+        }
+        .yearInReviewDownloadPDF{
+            font-size: 3.5vw;
+        }
+        .qutEntrepreneurshipLink{
+            font-size: 5vw;
+        }
+        .findUsAtTitle{
+            font-size: 4.5vw;
+        }
+        .aboutFooter{
+            margin-top: 75%;
+        }
+    }
     /* 990
     1250
     1350
