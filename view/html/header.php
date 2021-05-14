@@ -1,9 +1,9 @@
 <?php
     session_start();
+    error_reporting(0);
     require("../../controller/databaseCon.php");
-   
-    global $conn;
-    if(isset($_SESSION['login']))
+    
+    if($_SESSION['login'] == true)
     {
       $username = $_SESSION['username'];
     }
