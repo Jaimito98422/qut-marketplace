@@ -73,7 +73,7 @@
               <a href="html/industrial.php" target="_blank">
                 <p class="galleryFrontDesc">Industrial</p>
                 <div class="caption">
-                  <img class="galleryImage" src="../images/accessoriesImage.jpg">
+                  <img class="galleryImage" src="../images/accessoriesImage.png">
                 </div>
                 <p class="itemHeader">Header</p>
                 <p class="itemDescription">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent at euismod odio, sed rhoncus ex. Maecenas posuere viverra enim, 

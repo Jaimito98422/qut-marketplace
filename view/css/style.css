@@ -791,6 +791,12 @@ input {
         margin-left: 10%;
     }
     
+    .marketRedirect{
+        color: black !important;
+        margin-left: 10%;
+        font-weight:500;
+    }
+
     .referenceLinkSeperatorAbout{
         margin-left: 1%;
         color: #0066b9 !important;
@@ -897,6 +903,9 @@ input {
         .referenceLinkAbout{
             font-size: 2vw;
         }
+        .marketRedirect{
+            font-size: 2vw;
+        }
         .referenceLinkSeperatorAbout{
             font-size: 2vw;
         }
@@ -954,6 +963,9 @@ input {
             font-size: 10vw;
         }
         .referenceLinkAbout{
+            font-size: 2vw;
+        }
+        .marketRedirect{
             font-size: 2vw;
         }
         .referenceLinkSeperatorAbout{
@@ -1014,6 +1026,9 @@ input {
             font-size: 10vw;
         }
         .referenceLinkAbout{
+            font-size: 4vw;
+        }
+        .marketRedirect{
             font-size: 4vw;
         }
         .referenceLinkSeperatorAbout{
