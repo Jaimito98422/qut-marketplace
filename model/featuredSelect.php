@@ -9,7 +9,7 @@
         foreach($result as $row)
         {
             echo "<div class=\"card featuredProductCards\" style=\"width: 18rem;\">
-            <img class=\"card-img-top\" src='../images/";
+            <img class=\"card-img-top img-thumbnail\" src='../images/";
             echo $row['itemImage'];
             echo "'alt=\"Card image cap\"><div class=\"card-body\">";
             echo "<h4 class\"card-title\">Price: $";

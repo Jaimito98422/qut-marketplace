@@ -38,53 +38,33 @@
         </div>
       </div>
        <!--This starts the items below-->
-      <div class="container-fluid pushDownItems">
-        <div class="row">
-          <div class="col-md-4"> 
-            <div class="thumbnail">
-              <a href="html/electronics.php" target="_blank">
-                <p class="galleryFrontDesc" id="moveToFeatured">Electronics</p>
-                <div class="caption">
-                  <img class="galleryImage" src="../images/shirt.jpg">
-                </div>
-                <p class="itemHeader">Header</p>
-                <p class="itemDescription">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent at euismod odio, sed rhoncus ex. Maecenas posuere viverra enim, 
-                  sit amet vehicula ligula vulputate eget. In feugiat, leo nec faucibus dapibus, ipsum tellus maximus tellus, sit amet pharetra nunc dolor viverra risus. 
-                  Suspendisse congue quam at leo tincidunt, et pretium leo viverra.</p>
-              </a>
-            </div>
+       <div class="homePageContent">
+        <div class="homePageAlign">
+          <div class="whatsNewBox">
+            <p class="whatsNewTitle">What's New</p>
           </div>
-          <div class="col-md-4">
-            <div class="thumbnail">
-              <a href="html/arts.php" target="_blank">
-                <p class="galleryFrontDesc">Arts</p>
-                <div class="caption">
-                  <img class="galleryImage" src="../images/womenClothes.jpg">
-                </div>
-                <p class="itemHeader">Header</p>
-                <p class="itemDescription">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent at euismod odio, sed rhoncus ex. Maecenas posuere viverra enim, 
-                  sit amet vehicula ligula vulputate eget. In feugiat, leo nec faucibus dapibus, ipsum tellus maximus tellus, sit amet pharetra nunc dolor viverra risus. 
-                  Suspendisse congue quam at leo tincidunt, et pretium leo viverra.</p>
-              </a>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="thumbnail">
-              <a href="html/industrial.php" target="_blank">
-                <p class="galleryFrontDesc">Industrial</p>
-                <div class="caption">
-                  <img class="galleryImage" src="../images/accessoriesImage.png">
-                </div>
-                <p class="itemHeader">Header</p>
-                <p class="itemDescription">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent at euismod odio, sed rhoncus ex. Maecenas posuere viverra enim, 
-                  sit amet vehicula ligula vulputate eget. In feugiat, leo nec faucibus dapibus, ipsum tellus maximus tellus, sit amet pharetra nunc dolor viverra risus. 
-                  Suspendisse congue quam at leo tincidunt, et pretium leo viverra.</p>
-              </a>
-            </div>
-          </div>
+          <h1 class="newsTitle">QUT Marketplace In The Making!</h1>
+          <img src="../images/paintingMock.jpg" class="img-fluid newsImage">
+          <h2 class="newsHeader">QUT Marketplace in the making! Soon to be released.</h2>
+          <h4 class="newsText">Lorem ipsum dolor sit amet, consectetur 
+            adipiscing elit. Sed quis porta nulla. Vestibulum accumsan 
+            risus at nisl porta, at fermentum lorem placerat. Pellentesque 
+            nisl nunc, facilisis id pellentesque in, consequat in velit.
+             Sed dignissim vitae metus ac convallis. In hac habitasse platea 
+             dictumst.</h4>
         </div>
-      </div>
-      <?php include 'footer.php'; ?>
+       </div>
+       <footer>
+        <div id="footerOwn" class="aboutFooter" style="padding-bottom: 1vw;">
+          <p id="footerText">&#169 2021 QUT Marketplace - All rights reserved.</p>
+          <ul class="ulClass">
+            <li class="footerOwnClass"><a href="https://www.facebook.com/"><img class="socialMedia" src="../images/facebook.png"></a></li>
+            <li class="footerOwnClass"><a href="https://www.instagram.com/"><img class="socialMedia" src="../images/instagram.png"></a></li>
+            <li class="footerOwnClass"><a href="https://twitter.com/"><img class="socialMedia" src="../images/twitter.png"></a></li>
+            <li class="footerOwnClass"><a href="https://www.youtube.com/"><img class="socialMedia" src="../images/youtube.png"></a></li>
+          </ul>
+        </div>
+</footer>
       <script>
         $('.carousel').carousel({
         interval: 5000

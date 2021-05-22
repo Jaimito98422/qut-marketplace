@@ -889,7 +889,9 @@ input {
         margin-top: 20%;
     }
     
-    @media (max-width: 1250px){
+    
+
+    @media (max-width: 1400px){
         .aboutBody{
             background: none;
         }
@@ -1073,6 +1075,65 @@ input {
         }
         .aboutFooter{
             margin-top: 75%;
+        }
+    }
+
+    .homePageContent{
+
+    }
+
+    .homePageAlign{
+        margin-left: 10%;
+        margin-top: 5%;
+    }
+
+    .whatsNewBox{
+        background-color: #0066b9;
+        width: 35%;
+    }
+
+    .whatsNewTitle{
+        font-size: 5vw;
+        color: white !important;
+        text-align: center;
+    }
+
+    .homeCardTitle{
+        font-size: 1vw;
+    }
+
+    .newsTitle{
+        color: #0066b9 !important;
+        margin-top: 3%;
+    }
+
+    .newsImage{
+      width: 50%;
+    }
+
+    .newsText{
+        padding-right: 40%;
+    }
+
+    .newsHeader{
+        margin-top: 1%;
+    }
+
+    @media (max-width: 1000px){
+        .homePageAlign{
+            margin-top: 70%;
+        }
+        .whatsNewBox{
+            width: 90%;
+        }
+        .whatsNewTitle{
+            font-size: 3rem;
+        }
+        .newsImage{
+            width: 90%;
+        }
+        .newsText{
+            padding-right: 0%;
         }
     }
     /* 990
