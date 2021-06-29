@@ -1,11 +1,12 @@
 <?php
 
     try {
+        //Selecting all items from the database where ID = 1 which corresponds to Arts Category
         $stmt = $conn->prepare("SELECT * FROM storeitems WHERE storeItemsCategoryID=1");
         $stmt->bindParam(':user', $username);
         $stmt->execute();
         $result = $stmt->fetchAll(PDO::FETCH_ASSOC);
-
+        //Below it prints every column in the database for each row.
         foreach($result as $row)
         {
             echo "<div class=\"card featuredProductCards\" style=\"width: 18rem;\">

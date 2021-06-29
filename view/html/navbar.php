@@ -1,12 +1,13 @@
+<!-- Each page includes this file so that you don't have to copy and 
+paste the navbar code every time -->
 <nav class="navbar navbar-light qut-bg-two">
         <a class="navbar-brand navbarAlign" href="index.php">
           <img src="../images/QUT-logo-768x374.png" width="30%" height="30%" alt="">
         </a>
         <a id="loginHide" class="navbar-brand loginText" href="login.php"><img src="../images/loginlock2.png" style="padding-right: 0.3vw; padding-bottom: 0.3vw;"/>Login</a>
+        <!-- The lines below in php hide login button when logged in. Checks for session
+        Also will add additional buttons when logged in -->
         <?php 
-        //Move this to a new navbar maybe because this is not aligning the nav elements       
-        //Hide login button when logged in and change it with username with a drop down on it to logout
-        //Logout just changes session values and ends session.
         if(isset($_SESSION['username']))
         {
           $username = $_SESSION["username"];
@@ -28,6 +29,7 @@
         } 
         ?>
       </nav>
+      <!-- This is the contents of the navbar, where the dropdowns and links are -->
       <nav class="navbar navbar-expand-lg navbar-light qut-bg">
         <a class="navbar-brand navbarAlign" href="index.php">QUT Marketplace</a>
         <button class="navbar-toggler" type="button" style="border-color: #0a4a7e" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">

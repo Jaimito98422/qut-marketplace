@@ -637,7 +637,12 @@ input {
     input[type="text"], input[type="password"], input[type="number"]{
         background-color : #fff8c5; 
       }
-
+    
+    /*Login Form Portability */
+    /*
+    When the size of the browser exceeds 1350px it will not apply this otherwise
+    this code below is applied
+    */  
     @media (max-width: 1350px){
         .loginForm{
             width: 50%;
@@ -648,7 +653,10 @@ input {
             width: 100%;
         }
     }
-
+    /*
+    When the size of the browser exceeds 1250px it will not apply this otherwise
+    this code below is applied
+    */
     @media (max-width: 1250px){
         .loginForm{
             width: 50%;
@@ -658,7 +666,10 @@ input {
             width: 100%;
         }
     }
-
+    /*
+    When the size of the browser exceeds 990px it will not apply this otherwise
+    this code below is applied
+    */
     @media (max-width: 990px){
         .loginForm{
             width: 60%;
@@ -668,7 +679,10 @@ input {
             width: 100%;
         }
     }
-    
+    /*
+    When the size of the browser exceeds 600px it will not apply this otherwise
+    this code below is applied
+    */
     @media (max-width: 600px){
         .loginForm{
             width: 90%;
